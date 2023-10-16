@@ -1,4 +1,4 @@
-Welcome to the Spring-Boot wiki!-
+Welcome to the Spring-Boot wiki! -
 **Web apps** -
 Frameworks for fast, secure, and responsive web applications
 connected to any data store  
